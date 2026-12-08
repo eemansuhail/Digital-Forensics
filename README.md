@@ -1,6 +1,8 @@
 # Information Systems Forensics and Investigation
 
-**INFO37721 | Sheridan College | Academic coursework**
+**Sheridan College | Academic coursework**
+
+**Date**: January 2026 - May 2026
 
 This repository documents my digital forensics coursework, including evidence examination, disk imaging, network traffic analysis and a final investigation of a compromised virtual machine. Each folder contains a Markdown report and selected original screenshots with identifying information redacted where needed.
 
